@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             dgvItems = new DataGridView();
             cmbCategory = new ComboBox();
             txtSearch = new TextBox();
@@ -52,39 +52,40 @@
             // 
             dgvItems.BackgroundColor = SystemColors.InactiveCaptionText;
             dgvItems.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = SystemColors.ControlText;
-            dataGridViewCellStyle4.Font = new Font("Bahnschrift Condensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            dataGridViewCellStyle4.ForeColor = SystemColors.ButtonHighlight;
-            dataGridViewCellStyle4.SelectionBackColor = Color.HotPink;
-            dataGridViewCellStyle4.SelectionForeColor = SystemColors.ButtonHighlight;
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
-            dgvItems.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = SystemColors.ControlText;
+            dataGridViewCellStyle1.Font = new Font("Bahnschrift Condensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
+            dataGridViewCellStyle1.ForeColor = SystemColors.ButtonHighlight;
+            dataGridViewCellStyle1.SelectionBackColor = Color.HotPink;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.ButtonHighlight;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvItems.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvItems.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = SystemColors.InfoText;
-            dataGridViewCellStyle5.Font = new Font("Bahnschrift Condensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            dataGridViewCellStyle5.ForeColor = SystemColors.ControlLightLight;
-            dataGridViewCellStyle5.SelectionBackColor = Color.HotPink;
-            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.False;
-            dgvItems.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = SystemColors.InfoText;
+            dataGridViewCellStyle2.Font = new Font("Bahnschrift Condensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
+            dataGridViewCellStyle2.ForeColor = SystemColors.ControlLightLight;
+            dataGridViewCellStyle2.SelectionBackColor = Color.HotPink;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvItems.DefaultCellStyle = dataGridViewCellStyle2;
             dgvItems.EnableHeadersVisualStyles = false;
             dgvItems.GridColor = Color.HotPink;
-            dgvItems.Location = new Point(52, 232);
+            dgvItems.Location = new Point(46, 174);
+            dgvItems.Margin = new Padding(3, 2, 3, 2);
             dgvItems.Name = "dgvItems";
             dgvItems.RightToLeft = RightToLeft.No;
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = SystemColors.ActiveCaptionText;
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle6.ForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle6.SelectionBackColor = Color.HotPink;
-            dataGridViewCellStyle6.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
-            dgvItems.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = SystemColors.ActiveCaptionText;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle3.ForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.SelectionBackColor = Color.HotPink;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgvItems.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dgvItems.RowHeadersVisible = false;
             dgvItems.RowHeadersWidth = 51;
-            dgvItems.Size = new Size(740, 305);
+            dgvItems.Size = new Size(648, 229);
             dgvItems.TabIndex = 0;
             dgvItems.CellClick += dgvItems_CellClick;
             // 
@@ -95,10 +96,11 @@
             cmbCategory.Font = new Font("Bahnschrift Condensed", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 238);
             cmbCategory.ForeColor = Color.HotPink;
             cmbCategory.FormattingEnabled = true;
-            cmbCategory.ItemHeight = 40;
-            cmbCategory.Location = new Point(3, 3);
+            cmbCategory.ItemHeight = 31;
+            cmbCategory.Location = new Point(3, 2);
+            cmbCategory.Margin = new Padding(3, 2, 3, 2);
             cmbCategory.Name = "cmbCategory";
-            cmbCategory.Size = new Size(740, 48);
+            cmbCategory.Size = new Size(648, 39);
             cmbCategory.TabIndex = 1;
             cmbCategory.SelectedIndexChanged += cmbCategory_SelectedIndexChanged;
             // 
@@ -108,9 +110,10 @@
             txtSearch.BorderStyle = BorderStyle.None;
             txtSearch.Font = new Font("Bahnschrift Condensed", 18F, FontStyle.Bold, GraphicsUnit.Point, 238);
             txtSearch.ForeColor = Color.HotPink;
-            txtSearch.Location = new Point(3, 4);
+            txtSearch.Location = new Point(3, 3);
+            txtSearch.Margin = new Padding(3, 2, 3, 2);
             txtSearch.Name = "txtSearch";
-            txtSearch.Size = new Size(736, 37);
+            txtSearch.Size = new Size(644, 29);
             txtSearch.TabIndex = 2;
             txtSearch.TextChanged += txtSearch_TextChanged;
             // 
@@ -123,11 +126,12 @@
             btnAdd.FlatStyle = FlatStyle.Flat;
             btnAdd.Font = new Font("Bahnschrift Condensed", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
             btnAdd.ForeColor = Color.Black;
-            btnAdd.Location = new Point(52, 581);
+            btnAdd.Location = new Point(46, 436);
+            btnAdd.Margin = new Padding(3, 2, 3, 2);
             btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(131, 50);
+            btnAdd.Size = new Size(115, 38);
             btnAdd.TabIndex = 8;
-            btnAdd.Text = "Dodaj";
+            btnAdd.Text = "Add";
             btnAdd.TextColor = Color.Black;
             btnAdd.UseVisualStyleBackColor = false;
             btnAdd.Click += btnAdd_Click;
@@ -141,11 +145,12 @@
             btnEdit.FlatStyle = FlatStyle.Flat;
             btnEdit.Font = new Font("Bahnschrift Condensed", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
             btnEdit.ForeColor = Color.Black;
-            btnEdit.Location = new Point(353, 581);
+            btnEdit.Location = new Point(309, 436);
+            btnEdit.Margin = new Padding(3, 2, 3, 2);
             btnEdit.Name = "btnEdit";
-            btnEdit.Size = new Size(131, 50);
+            btnEdit.Size = new Size(115, 38);
             btnEdit.TabIndex = 9;
-            btnEdit.Text = "Edytuj";
+            btnEdit.Text = "Edit";
             btnEdit.TextColor = Color.Black;
             btnEdit.UseVisualStyleBackColor = false;
             btnEdit.Click += btnEdit_Click;
@@ -159,11 +164,12 @@
             btnDelete.FlatStyle = FlatStyle.Flat;
             btnDelete.Font = new Font("Bahnschrift Condensed", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
             btnDelete.ForeColor = Color.Black;
-            btnDelete.Location = new Point(200, 581);
+            btnDelete.Location = new Point(175, 436);
+            btnDelete.Margin = new Padding(3, 2, 3, 2);
             btnDelete.Name = "btnDelete";
-            btnDelete.Size = new Size(131, 50);
+            btnDelete.Size = new Size(115, 38);
             btnDelete.TabIndex = 10;
-            btnDelete.Text = "Usuń";
+            btnDelete.Text = "Delete";
             btnDelete.TextColor = Color.Black;
             btnDelete.UseVisualStyleBackColor = false;
             btnDelete.Click += btnDelete_Click;
@@ -177,11 +183,12 @@
             btnBorrow.FlatStyle = FlatStyle.Flat;
             btnBorrow.Font = new Font("Bahnschrift Condensed", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
             btnBorrow.ForeColor = Color.Black;
-            btnBorrow.Location = new Point(510, 581);
+            btnBorrow.Location = new Point(446, 436);
+            btnBorrow.Margin = new Padding(3, 2, 3, 2);
             btnBorrow.Name = "btnBorrow";
-            btnBorrow.Size = new Size(131, 50);
+            btnBorrow.Size = new Size(115, 38);
             btnBorrow.TabIndex = 11;
-            btnBorrow.Text = "Wypożycz";
+            btnBorrow.Text = "Borrow";
             btnBorrow.TextColor = Color.Black;
             btnBorrow.UseVisualStyleBackColor = false;
             btnBorrow.Click += btnBorrow_Click;
@@ -195,11 +202,12 @@
             btnReturn.FlatStyle = FlatStyle.Flat;
             btnReturn.Font = new Font("Bahnschrift Condensed", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
             btnReturn.ForeColor = Color.Black;
-            btnReturn.Location = new Point(661, 581);
+            btnReturn.Location = new Point(578, 436);
+            btnReturn.Margin = new Padding(3, 2, 3, 2);
             btnReturn.Name = "btnReturn";
-            btnReturn.Size = new Size(131, 50);
+            btnReturn.Size = new Size(115, 38);
             btnReturn.TabIndex = 12;
-            btnReturn.Text = "Zwrot";
+            btnReturn.Text = "Return";
             btnReturn.TextColor = Color.Black;
             btnReturn.UseVisualStyleBackColor = false;
             btnReturn.Click += btnReturn_Click;
@@ -208,18 +216,20 @@
             // 
             panel1.BackColor = Color.HotPink;
             panel1.Controls.Add(txtSearch);
-            panel1.Location = new Point(49, 150);
+            panel1.Location = new Point(43, 112);
+            panel1.Margin = new Padding(3, 2, 3, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(743, 44);
+            panel1.Size = new Size(650, 33);
             panel1.TabIndex = 13;
             // 
             // panel2
             // 
             panel2.BackColor = Color.HotPink;
             panel2.Controls.Add(cmbCategory);
-            panel2.Location = new Point(49, 49);
+            panel2.Location = new Point(43, 37);
+            panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(748, 53);
+            panel2.Size = new Size(654, 40);
             panel2.TabIndex = 14;
             // 
             // lblTitle
@@ -227,9 +237,9 @@
             lblTitle.AutoSize = true;
             lblTitle.Font = new Font("Bahnschrift SemiCondensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
             lblTitle.ForeColor = Color.HotPink;
-            lblTitle.Location = new Point(47, 124);
+            lblTitle.Location = new Point(41, 93);
             lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(42, 24);
+            lblTitle.Size = new Size(36, 19);
             lblTitle.TabIndex = 15;
             lblTitle.Text = "Title";
             // 
@@ -238,18 +248,18 @@
             lblCategory.AutoSize = true;
             lblCategory.Font = new Font("Bahnschrift SemiCondensed", 12F, FontStyle.Regular, GraphicsUnit.Point, 238);
             lblCategory.ForeColor = Color.HotPink;
-            lblCategory.Location = new Point(49, 26);
+            lblCategory.Location = new Point(43, 20);
             lblCategory.Name = "lblCategory";
-            lblCategory.Size = new Size(78, 24);
+            lblCategory.Size = new Size(65, 19);
             lblCategory.TabIndex = 16;
             lblCategory.Text = "Category";
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.InfoText;
-            ClientSize = new Size(864, 707);
+            ClientSize = new Size(756, 530);
             Controls.Add(lblCategory);
             Controls.Add(lblTitle);
             Controls.Add(panel1);
@@ -260,6 +270,7 @@
             Controls.Add(btnAdd);
             Controls.Add(dgvItems);
             Controls.Add(panel2);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
