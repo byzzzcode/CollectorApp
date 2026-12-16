@@ -1,0 +1,8 @@
+# Pliki tymczasowe Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# Ustawienia użytkownika
+*.csproj.user
+*.suo
