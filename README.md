@@ -70,6 +70,34 @@ Created by \[byzzzcode](https://github.com/byzzzcode)
 
 
 
+\## Screenshots
+
+
+
+\### Main Application Window
+
+!\[Main Window](screenshots/CollectorAppImage1.png)
+
+
+
+\### Main Application Window
+
+!\[Main Window](screenshots/CollectorAppImage2.png)
+
+
+
+\### Add Item
+
+!\[Add Item](screenshots/CollectorAppImage3.png)
+
+
+
+\### Edit Item
+
+!\[Edit Item](screenshots/CollectorAppImage4.png)
+
+
+
 Polski
 
 
@@ -137,4 +165,8 @@ Projekt został stworzony w celu rozwijania umiejętności programowania w języ
 \## Autor
 
 Projekt stworzony przez \[byzzzcode](https://github.com/byzzzcode)
+
+
+
+
 
