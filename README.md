@@ -64,6 +64,8 @@ Project Status
 
 This project was created as a personal programming project to practice C# Windows Forms development and database management.
 
+
+
 \## Author
 
 Created by \[byzzzcode](https://github.com/byzzzcode)
@@ -165,8 +167,4 @@ Projekt został stworzony w celu rozwijania umiejętności programowania w języ
 \## Autor
 
 Projekt stworzony przez \[byzzzcode](https://github.com/byzzzcode)
-
-
-
-
 
